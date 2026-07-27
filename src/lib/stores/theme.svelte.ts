@@ -1,5 +1,5 @@
 export function createThemeStore() {
-	let theme = $state<'light' | 'dark' | null>(null);
+	let theme = $state<'light' | 'dark'>('light');
 
 	function init() {
 		const saved = localStorage.getItem('theme');
@@ -7,8 +7,8 @@ export function createThemeStore() {
 			theme = saved;
 			document.documentElement.setAttribute('data-theme', saved);
 		} else {
-			theme = null;
-			document.documentElement.removeAttribute('data-theme');
+			theme = 'light';
+			document.documentElement.setAttribute('data-theme', 'light');
 		}
 	}
 

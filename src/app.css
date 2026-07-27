@@ -31,24 +31,6 @@
   --shadow-sticker: 3px 4px 0 rgba(0,0,0,.3);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme]) {
-    --red: #d64539;
-    --red-dark: #b83a2e;
-    --ink: #f0e8dc;
-    --muted: #a39285;
-    --paper: #1f1814;
-    --paper-light: #2a221d;
-    --plywood: #1a1410;
-    --gold: #d9972b;
-    --wood: #8b6645;
-    --green: #5a8c54;
-    --line: rgba(240, 232, 220, .12);
-    --shadow-soft: 6px 6px 0 rgba(0,0,0,.25);
-    --shadow-sticker: 3px 4px 0 rgba(0,0,0,.3);
-  }
-}
-
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
