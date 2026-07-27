@@ -10,18 +10,22 @@ web
 
 Dua audiens utama dengan kebutuhan berbeda:
 
-- **Calon pengunjung:** Orang yang belum pernah ke Bakso Jamil. Mereka mencari lokasi, jam buka, menu andalan, dan gambaran tempat sebelum memutuskan datang. Skenario: baru pindah/lewat Jombang, penasaran setelah melihat di Google Maps, atau mencari rekomendasi bakso di area Gambiran.
+- **Calon pengunjung:** Orang yang belum pernah ke Bakso Jamil. Mereka mencari lokasi, jam buka, menu andalan, dan gambaran tempat sebelum memutuskan datang. Skenario: baru pindah/lewat Jombang, penasaran setelah melihat di Google Maps, atau mencari rekomendasi tahu-bakso di area Mojoagung.
 - **Pelanggan tetap:** Orang yang sudah sering ke Bakso Jamil. Mereka butuh akses cepat ke petunjuk arah, nomor telepon, atau sekadar konfirmasi bahwa tempat masih buka. Skenario: pengin mampir lagi, ajak teman, atau ngecek sebelum perjalanan.
 
 ## Product Purpose
 
-Website company profile yang mendorong kunjungan fisik sekaligus membangun citra/kepercayaan terhadap Bakso Jamil sebagai warung tahu-bakso legendaris di Gambiran, Jombang.
+Website company profile yang mendorong kunjungan fisik sekaligus membangun citra/kepercayaan terhadap Bakso Jamil sebagai warung tahu-bakso legendaris di Mojoagung, Jombang.
 
 Keberhasilan: pengunjung website mendapat informasi cukup untuk memutuskan datang dan/atau membuka Google Maps untuk navigasi.
 
 ## Positioning
 
 **Tahu Legendaris.** Bakso Jamil dikenal bukan karena bakso biasa, melainkan karena Tahu-nya yang punya cita rasa berbeda dari tahu bakso pada umumnya. Banyak orang datang khusus untuk Tahu, bukan bakso. Jika tahu habis, pembeli kadang memilih pulang — Tahu adalah alasan kunjungan.
+
+## Lokasi
+
+Dusun Kagulan, Desa Janti, Kecamatan Mojoagung, Kabupaten Jombang, Jawa Timur.
 
 ## Operating Context
 
@@ -41,7 +45,7 @@ Keberhasilan: pengunjung website mendapat informasi cukup untuk memutuskan datan
 ## Brand Commitments
 
 - Nama: **Bakso Jamil**
-- Lokasi: Gambiran, Kabupaten Jombang, Jawa Timur.
+- Lokasi: Dusun Kagulan, Desa Janti, Kecamatan Mojoagung, Kabupaten Jombang, Jawa Timur.
 - Tidak ada aset merek seperti logo vektor, warna korporat, atau tagline resmi yang disediakan.
 - Kebebasan visual penuh selama fakta produk dihormati.
 

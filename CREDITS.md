@@ -8,7 +8,7 @@ File `detail-bakso`, `detail-tahu`, dan `og` merupakan crop dari foto yang sama.
 
 ## Informasi lokasi
 
-Nama area ditulis sebagai Gambiran, Kabupaten Jombang, Jawa Timur berdasarkan listing publik yang terkait dengan lokasi Google Maps. Jam buka, harga, nomor telepon, dan daftar menu tidak dicantumkan karena belum tersedia dari sumber yang cukup terverifikasi untuk versi ini.
+Lokasi: Dusun Kagulan, Desa Janti, Kecamatan Mojoagung, Kabupaten Jombang, Jawa Timur. Jam buka, harga, nomor telepon, dan daftar menu tidak dicantumkan karena belum tersedia dari sumber yang cukup terverifikasi untuk versi ini.
 
 ## Tautan lokasi
 

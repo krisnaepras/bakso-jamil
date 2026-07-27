@@ -1,216 +1,223 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-07-27T00:00:00.000Z",
-  "title": "Design System: Bakso Jamil",
+  "title": "Design System: Bakso Jamil — Papan Nama & Stiker",
   "extensions": {
     "colorMeta": {
       "primary": {
         "role": "primary",
-        "displayName": "Chili Pepper",
-        "canonical": "#9f231b",
-        "tonalRamp": ["#3a0a07", "#5a100b", "#76150f", "#9f231b", "#c43a2a", "#d96a54", "#e89a86", "#f5cec2"]
+        "displayName": "Sticker Red",
+        "canonical": "#c73a2b",
+        "tonalRamp": ["#3d0f0b", "#5e1811", "#802217", "#c73a2b", "#d9604d", "#e48a79", "#efb5aa", "#f8ddd7"]
       },
       "primary-dark": {
         "role": "primary",
-        "displayName": "Chili Dark",
-        "canonical": "#76150f",
+        "displayName": "Sticker Dark",
+        "canonical": "#9a2317",
         "tonalRamp": []
       },
       "neutral-ink": {
         "role": "neutral",
-        "displayName": "Cracked Pepper",
+        "displayName": "Ink",
         "canonical": "#221a16",
-        "tonalRamp": ["#0d0a08", "#16100d", "#1f1713", "#2d221d", "#4a3a32", "#6d625b", "#a0948c", "#d0c9c4"]
+        "tonalRamp": ["#0d0a08", "#16100d", "#221a16", "#2d221d", "#4a3a32", "#6d625b", "#a0948c", "#d0c9c4"]
       },
       "neutral-muted": {
         "role": "neutral",
         "displayName": "Sea Salt",
-        "canonical": "#6d625b",
+        "canonical": "#7a6b62",
         "tonalRamp": []
       },
       "neutral-paper": {
         "role": "neutral",
-        "displayName": "Wax Paper",
-        "canonical": "#fffaf0",
-        "tonalRamp": ["#e8dcc8", "#efe5d4", "#f5edde", "#faf3e7", "#fcf6ed", "#fdf9f2", "#fefbf7", "#fffdfb"]
+        "displayName": "Plywood",
+        "canonical": "#f5f0e8",
+        "tonalRamp": ["#e0d6c8", "#e8dfd2", "#f0e8dd", "#f5f0e8", "#f8f4ee", "#fbf8f4", "#fdfdfa", "#ffffff"]
       },
       "neutral-paper-2": {
         "role": "neutral",
-        "displayName": "Wax Paper Fold",
-        "canonical": "#f4ead9",
+        "displayName": "Paper Light",
+        "canonical": "#faf6f0",
         "tonalRamp": []
       },
-      "neutral-surface": {
+      "neutral-plywood": {
         "role": "neutral",
-        "displayName": "Tofu Sheet",
-        "canonical": "#fffdf8",
+        "displayName": "Plywood Dark",
+        "canonical": "#ede5d8",
         "tonalRamp": []
       },
-      "accent-leaf": {
+      "accent-gold": {
         "role": "accent",
-        "displayName": "Banana Leaf",
-        "canonical": "#3d5d3a",
-        "tonalRamp": ["#141f13", "#1f311d", "#2c4429", "#3d5d3a", "#547e4f", "#76a470", "#9fc19a", "#cbddc8"]
+        "displayName": "Gold",
+        "canonical": "#d9972b",
+        "tonalRamp": ["#422b0b", "#664314", "#8c5d1d", "#b37825", "#d9972b", "#e2b04d", "#ecc977", "#f5e3af"]
       },
-      "accent-broth": {
+      "accent-wood": {
         "role": "accent",
-        "displayName": "Beef Broth",
-        "canonical": "#bd6f32",
-        "tonalRamp": ["#3d210b", "#5e3313", "#80471c", "#a85e28", "#bd6f32", "#d08c4f", "#e0ae79", "#efd1b2"]
+        "displayName": "Wood",
+        "canonical": "#7c4a2b",
+        "tonalRamp": []
+      },
+      "accent-green": {
+        "role": "accent",
+        "displayName": "Green",
+        "canonical": "#3d6838",
+        "tonalRamp": []
       },
       "border-line": {
         "role": "neutral",
         "displayName": "Garis",
-        "canonical": "rgba(34, 26, 22, .17)",
+        "canonical": "rgba(34, 26, 22, .15)",
         "tonalRamp": []
       }
     },
     "typographyMeta": {
       "display": {
         "displayName": "Display",
-        "purpose": "Hero headline — satu kalimat pendek yang langsung menyampaikan inti."
+        "purpose": "Hero 'TAHU' lettering hanya. Satu kata, satu viewport."
       },
       "headline": {
         "displayName": "Headline",
-        "purpose": "Section title — judul seksi yang tegas."
+        "purpose": "Section headings — Bangers, besar, dengan sedikit rotation."
       },
       "title": {
         "displayName": "Title",
-        "purpose": "Judul di dalam kartu atau komponen."
+        "purpose": "Judul dalam kartu dan komponen."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Teks paragraf utama. Max 75 karakter per baris."
+        "purpose": "Teks paragraf utama. System sans, max 75 karakter per baris."
       },
       "label": {
         "displayName": "Label",
-        "purpose": "Kicker, caption, tombol. ALL CAPS dengan letter-spacing lebar."
+        "purpose": "Caption, metadata. System sans, uppercase, letter-spacing lebar."
       }
     },
     "shadows": [
       {
-        "name": "ambient-soft",
-        "value": "0 22px 70px rgba(73, 36, 20, .13)",
-        "purpose": "Soft shadow default untuk kartu, foto, dan container mengapung."
+        "name": "soft",
+        "value": "6px 6px 0 rgba(0,0,0,.08)",
+        "purpose": "Soft offset shadow untuk rough frames, cards, containers."
+      },
+      {
+        "name": "sticker",
+        "value": "3px 4px 0 rgba(0,0,0,.12)",
+        "purpose": "Small offset shadow untuk sticker buttons dan badges. Mensimulasikan ketebalan stiker fisik."
       }
     ],
     "motion": [
       {
         "name": "ease-standard",
         "value": "ease",
-        "purpose": "Default easing untuk state transitions (hover, focus)."
+        "purpose": "Default easing untuk state transitions."
       },
       {
         "name": "duration-fast",
-        "value": ".16s",
+        "value": ".15s",
         "purpose": "Transisi cepat untuk tombol dan elemen interaktif."
       },
       {
-        "name": "duration-image",
-        "value": ".6s cubic-bezier(.2, .7, .2, 1)",
-        "purpose": "Easing untuk hover scale pada foto di detail cards."
+        "name": "duration-reveal",
+        "value": ".5s ease",
+        "purpose": "Scroll reveal animation."
       }
     ],
     "breakpoints": [
-      { "name": "sm", "value": "430px" },
-      { "name": "md", "value": "760px" },
-      { "name": "lg", "value": "980px" },
-      { "name": "xl", "value": "1180px" }
+      { "name": "xs", "value": "440px" },
+      { "name": "sm", "value": "760px" },
+      { "name": "md", "value": "960px" },
+      { "name": "lg", "value": "1120px" }
     ]
   },
   "components": [
     {
-      "name": "Primary Button",
+      "name": "Sticker Button (Red)",
       "kind": "button",
-      "refersTo": "button-primary",
-      "description": "Tombol aksi utama — berani, solid, hangat. Digunakan untuk CTA Maps dan tindakan navigasi.",
-      "html": "<button class=\"ds-btn-primary\">\n  Buka Maps\n  <svg class=\"ds-btn-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M14 3h7v7M10 14 21 3M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5\"/></svg>\n</button>",
-      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 0 20px; border: 2px solid #221a16; border-radius: 999px; color: #fff; background: #9f231b; font-family: Aptos, 'Segoe UI', Helvetica, sans-serif; font-size: 13px; font-weight: 900; line-height: 1.1; text-decoration: none; cursor: pointer; transition: transform .16s ease, background .16s ease; } .ds-btn-primary:hover { background: #76150f; transform: translate(2px, 2px); } .ds-btn-primary:active { transform: translate(4px, 4px); } .ds-btn-icon { width: 18px; height: 18px; flex: 0 0 auto; }"
+      "refersTo": "button-sticker",
+      "description": "Tombol utama bergaya stiker — seperti stiker yang ditempel di kaca warung. Untuk CTA Maps dan aksi utama.",
+      "html": "<a class=\"ds-sticker\" href=\"#\">\n  BUKA MAPS\n  <svg class=\"ds-sticker-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><path d=\"M12 21s7-5.1 7-12a7 7 0 1 0-14 0c0 6.9 7 12 7 12Z\"/><circle cx=\"12\" cy=\"9\" r=\"2.5\"/></svg>\n</a>",
+      "css": ".ds-sticker { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 13px 26px; border: 3px solid #f5f0e8; border-radius: 4px; background: #c73a2b; color: #f5f0e8; font-family: Bangers, Impact, sans-serif; font-size: 22px; letter-spacing: .04em; text-decoration: none; box-shadow: 0 0 0 2px #221a16, 3px 4px 0 rgba(0,0,0,.12); transform: rotate(-1.2deg); line-height: 1; transition: transform .15s, box-shadow .15s; } .ds-sticker:hover { transform: rotate(-.6deg) translate(-2px, -2px); box-shadow: 0 0 0 2px #221a16, 5px 6px 0 rgba(0,0,0,.08); } .ds-sticker:active { transform: rotate(-.6deg) translate(1px, 1px); box-shadow: 0 0 0 2px #221a16; } .ds-sticker-icon { width: 20px; height: 20px; flex: 0 0 auto; }"
     },
     {
-      "name": "Light Button",
+      "name": "Sticker Button (Light)",
       "kind": "button",
-      "refersTo": "button-light",
-      "description": "Tombol aksi sekunder — lebih tenang, warnanya menyatu dengan background. Digunakan untuk navigasi internal (Lihat sajian).",
-      "html": "<button class=\"ds-btn-light\">\n  Lihat sajian\n</button>",
-      "css": ".ds-btn-light { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 0 20px; border: 2px solid #221a16; border-radius: 999px; color: #221a16; background: #fffdf8; font-family: Aptos, 'Segoe UI', Helvetica, sans-serif; font-size: 13px; font-weight: 900; line-height: 1.1; text-decoration: none; cursor: pointer; transition: transform .16s ease, background .16s ease; } .ds-btn-light:hover { background: #fff4df; transform: translate(2px, 2px); } .ds-btn-light:active { transform: translate(4px, 4px); }"
+      "refersTo": "button-sticker-light",
+      "description": "Tombol sekunder bergaya stiker — lebih tenang. Untuk navigasi internal.",      
+      "html": "<a class=\"ds-sticker-light\" href=\"#\">\n  Lihat sajian\n</a>",
+      "css": ".ds-sticker-light { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 13px 26px; border: 3px solid #f5f0e8; border-radius: 4px; background: #faf6f0; color: #221a16; font-family: Bangers, Impact, sans-serif; font-size: 22px; letter-spacing: .04em; text-decoration: none; box-shadow: 0 0 0 2px #221a16, 3px 4px 0 rgba(0,0,0,.12); transform: rotate(.8deg); line-height: 1; transition: transform .15s, background .15s, box-shadow .15s; } .ds-sticker-light:hover { background: #ede5d8; transform: rotate(.4deg) translate(-2px, -2px); box-shadow: 0 0 0 2px #221a16, 5px 6px 0 rgba(0,0,0,.08); } .ds-sticker-light:active { transform: translate(1px, 1px); box-shadow: 0 0 0 2px #221a16; }"
     },
     {
       "name": "Navigation Link",
       "kind": "nav",
       "refersTo": "",
-      "description": "Link navigasi desktop dengan hover underline grow effect dari kiri ke kanan.",
-      "html": "<nav style=\"display:flex;gap:26px;align-items:center;padding:12px 0;\">\n  <a class=\"ds-nav-link\" href=\"#\">Tentang</a>\n  <a class=\"ds-nav-link\" href=\"#\">Sajian</a>\n  <a class=\"ds-nav-link\" href=\"#\">Kunjungan</a>\n</nav>",
-      "css": ".ds-nav-link { position: relative; padding-block: 8px; color: #221a16; font-family: Aptos, 'Segoe UI', Helvetica, sans-serif; font-size: 13px; font-weight: 800; text-decoration: none; } .ds-nav-link::after { content: ''; position: absolute; left: 0; right: 100%; bottom: 2px; height: 2px; background: #9f231b; transition: right .2s ease; } .ds-nav-link:hover::after { right: 0; }"
+      "description": "Link navigasi desktop dengan hover underline grow effect dari kiri ke kanan. Gaya papan nama warung.",
+      "html": "<nav style=\"display:flex;gap:20px;align-items:center;padding:12px 0;\">\n  <a class=\"ds-nav-link\" href=\"#\">Tentang</a>\n  <a class=\"ds-nav-link\" href=\"#\">Sajian</a>\n  <a class=\"ds-nav-link\" href=\"#\">Kunjungan</a>\n</nav>",
+      "css": ".ds-nav-link { position: relative; font-weight: 700; font-size: 14px; text-decoration: none; color: #221a16; padding: 4px 0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; } .ds-nav-link::after { content: ''; position: absolute; left: 0; right: 100%; bottom: -1px; height: 3px; background: #c73a2b; border-radius: 2px; transition: right .2s; } .ds-nav-link:hover::after { right: 0; }"
     },
     {
-      "name": "Default Card",
+      "name": "Rough Frame",
       "kind": "card",
       "refersTo": "card-default",
-      "description": "Kartu kontainer standar — background Tofu Sheet, corner besar, shadow lembut. Untuk foto detail dan konten pasif.",
-      "html": "<div class=\"ds-card\">\n  <div class=\"ds-card-img\" style=\"height:260px;background:#bd6f32;border-radius:26px;overflow:hidden;\">\n    <div style=\"width:100%;height:100%;background:linear-gradient(135deg,#bd6f32 0%,#d08c4f 100%)\"></div>\n  </div>\n  <div class=\"ds-card-body\">\n    <span class=\"ds-card-label\">Bagian utama</span>\n    <h3 class=\"ds-card-title\">Bakso &amp; kuah</h3>\n    <p class=\"ds-card-desc\">Bakso tersaji dalam kuah berwarna kecokelatan yang tampak hangat.</p>\n  </div>\n</div>",
-      "css": ".ds-card { border: 1px solid rgba(34, 26, 22, .17); border-radius: 26px; overflow: hidden; background: #fffdf8; box-shadow: 0 22px 70px rgba(73, 36, 20, .13); } .ds-card-img { position: relative; } .ds-card-body { padding: 26px; } .ds-card-label { display: block; margin-bottom: 6px; color: #bd6f32; font-family: Aptos, 'Segoe UI', Helvetica, sans-serif; font-size: 11px; font-weight: 900; letter-spacing: .13em; text-transform: uppercase; } .ds-card-title { margin: 0 0 7px; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; font-size: clamp(30px, 4vw, 52px); font-weight: 500; letter-spacing: .015em; text-transform: uppercase; line-height: .98; color: #221a16; } .ds-card-desc { margin: 0; color: rgba(34, 26, 22, .82); font-family: Aptos, 'Segoe UI', Helvetica, sans-serif; font-size: 13px; line-height: 1.6; }"
+      "description": "Bingkai foto bergaya cat tangan — irregular corners, multiple border layers yang mensimulasikan cat lama.",
+      "html": "<div class=\"ds-frame\">\n  <div style=\"width:100%;height:320px;background:linear-gradient(135deg,#d9972b 0%,#c73a2b 100%);border-radius:12px 16px 10px 18px;\"></div>\n</div>",
+      "css": ".ds-frame { position: relative; padding: 10px; background: #faf6f0; border: 3px solid #221a16; border-radius: 18px 22px 16px 24px; box-shadow: 6px 6px 0 rgba(0,0,0,.08); } .ds-frame::after { content: ''; position: absolute; inset: 6px; border: 2px solid #d9972b; border-radius: 14px 18px 12px 20px; pointer-events: none; opacity: .5; }"
     },
     {
-      "name": "Accent Card — Banana Leaf",
-      "kind": "card",
-      "refersTo": "card-accent",
-      "description": "Kartu aksen hijau — latar Banana Leaf, teks putih. Untuk testimoni, quote, atau konten yang perlu diberi bobot berbeda.",
-      "html": "<div class=\"ds-card-accent\">\n  <div style=\"font-family:Georgia,Cambria,serif;font-size:86px;line-height:.7;opacity:.45;\">\"</div>\n  <blockquote style=\"margin:36px 0;font-family:Georgia,Cambria,serif;font-size:clamp(27px,3vw,42px);font-weight:700;line-height:1.12;\">Tempat makan yang tidak perlu banyak gaya. Datang, duduk, lalu nikmati selagi hangat.</blockquote>\n  <p style=\"margin:0;color:rgba(255,250,240,.78);font-family:Aptos,'Segoe UI',Helvetica,sans-serif;font-size:14px;line-height:1.6;\">Bakso Jamil berada di kawasan Gambiran, Kabupaten Jombang.</p>\n</div>",
-      "css": ".ds-card-accent { display: flex; flex-direction: column; justify-content: space-between; padding: clamp(28px, 4vw, 52px); border: 2px solid #221a16; border-radius: 26px; color: #fff; background: #3d5d3a; }"
+      "name": "Sticker Item (Stiker Wall)",
+      "kind": "chip",
+      "refersTo": "",
+      "description": "Item stiker di stiker-wall — label menu andalan yang disusun seperti stiker di papan.",
+      "html": "<div style=\"display:flex;flex-wrap:wrap;gap:14px;\">\n  <span class=\"ds-stiker-item\">Tahu</span>\n  <span class=\"ds-stiker-item ds-stiker-item--red\">Bakso</span>\n  <span class=\"ds-stiker-item\">Kuah hangat</span>\n</div>",
+      "css": ".ds-stiker-item { padding: 10px 22px; border: 3px solid #221a16; border-radius: 3px; background: #faf6f0; font-family: Bangers, Impact, sans-serif; font-size: 20px; letter-spacing: .04em; transform: rotate(1.8deg); box-shadow: 3px 4px 0 rgba(0,0,0,.12); white-space: nowrap; } .ds-stiker-item--red { background: #c73a2b; color: #f5f0e8; transform: rotate(-1.5deg); } .ds-stiker-item::after { content: ' \\2605'; color: #d9972b; font-size: 14px; }"
     },
     {
       "name": "Detail Card with Overlay",
       "kind": "card",
       "refersTo": "",
-      "description": "Kartu foto dengan overlay gradient gelap di 38% bawah — teks selalu terbaca di atas foto apa pun.",
-      "html": "<div class=\"ds-card-overlay\">\n  <div style=\"width:100%;height:100%;background:linear-gradient(135deg,#bd6f32 0%,#e0ae79 100%);min-height:360px;\"></div>\n  <div class=\"ds-card-overlay-copy\">\n    <span class=\"ds-card-overlay-label\">Bagian utama</span>\n    <h3 class=\"ds-card-overlay-title\">Bakso &amp; kuah</h3>\n    <p class=\"ds-card-overlay-desc\">Bakso tersaji dalam kuah berwarna kecokelatan yang tampak hangat.</p>\n  </div>\n</div>",
-      "css": ".ds-card-overlay { position: relative; min-height: 360px; overflow: hidden; border-radius: 26px; background: #fffdf8; box-shadow: 0 22px 70px rgba(73, 36, 20, .13); } .ds-card-overlay::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 38%, rgba(28, 11, 6, .74)); pointer-events: none; } .ds-card-overlay-copy { position: absolute; left: 26px; right: 26px; bottom: 24px; z-index: 2; color: #fff; } .ds-card-overlay-label { display: block; margin-bottom: 6px; color: #e0ae79; font-family: Aptos, 'Segoe UI', Helvetica, sans-serif; font-size: 11px; font-weight: 900; letter-spacing: .13em; text-transform: uppercase; } .ds-card-overlay-title { margin: 0 0 7px; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; font-size: clamp(30px, 4vw, 52px); font-weight: 500; letter-spacing: .015em; text-transform: uppercase; line-height: .98; } .ds-card-overlay-desc { margin: 0; max-width: 520px; color: rgba(255,255,255,.82); font-family: Aptos, 'Segoe UI', Helvetica, sans-serif; font-size: 13px; line-height: 1.6; }"
-    },
-    {
-      "name": "Stamp Badge",
-      "kind": "custom",
-      "refersTo": "",
-      "description": "Badge lingkaran dekoratif miring — seperti stempel di foto hero. Memberi kesan 'resmi' atau 'signature'.",
-      "html": "<div class=\"ds-stamp\">\n  <strong class=\"ds-stamp-text\">Bakso hangat<br>Jombang</strong>\n</div>",
-      "css": ".ds-stamp { width: 156px; aspect-ratio: 1; display: grid; place-items: center; border: 2px solid #221a16; border-radius: 50%; color: #fffaf0; background: #9f231b; transform: rotate(-8deg); text-align: center; } .ds-stamp-text { max-width: 92px; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; font-size: 21px; font-weight: 500; line-height: 1.05; letter-spacing: .05em; text-transform: uppercase; }"
+      "description": "Kartu foto dengan overlay gradient gelap di 38% bawah. Label kategori bergaya stiker.",
+      "html": "<div class=\"ds-detail-card\">\n  <div style=\"width:100%;height:100%;min-height:360px;background:linear-gradient(135deg,#d9972b 0%,#e2b04d 100%);\"></div>\n  <div class=\"ds-detail-copy\">\n    <span class=\"ds-detail-label\">Isian</span>\n    <h3 class=\"ds-detail-title\">Bakso &amp; kuah</h3>\n    <p class=\"ds-detail-desc\">Bakso tersaji dalam kuah berwarna kecokelatan yang tampak hangat.</p>\n  </div>\n</div>",
+      "css": ".ds-detail-card { position: relative; min-height: 360px; overflow: hidden; border: 3px solid #221a16; border-radius: 18px 22px 16px 24px; background: #faf6f0; box-shadow: 6px 6px 0 rgba(0,0,0,.08); } .ds-detail-card::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 38%, rgba(28, 11, 6, .7)); pointer-events: none; } .ds-detail-copy { position: absolute; left: 22px; right: 22px; bottom: 20px; z-index: 2; color: #f5f0e8; } .ds-detail-label { display: inline-block; padding: 4px 12px; margin-bottom: 8px; border: 2px solid #221a16; border-radius: 3px; background: #c73a2b; color: #f5f0e8; font-family: Bangers, Impact, sans-serif; font-size: 11px; letter-spacing: .04em; text-transform: uppercase; transform: rotate(-1deg); } .ds-detail-title { font-family: Bangers, Impact, sans-serif; font-size: clamp(30px, 4vw, 50px); letter-spacing: .01em; margin: 0 0 6px; line-height: .98; } .ds-detail-desc { max-width: 500px; margin: 0; color: rgba(255,255,255,.82); font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 13px; line-height: 1.6; }"
     },
     {
       "name": "FAQ Accordion",
       "kind": "custom",
       "refersTo": "",
-      "description": "Akordion FAQ dengan ikon + yang berotasi 45° saat open.",
-      "html": "<details class=\"ds-faq\">\n  <summary class=\"ds-faq-summary\">Apakah bisa makan di tempat atau dibungkus?</summary>\n  <p class=\"ds-faq-body\">Informasi publik lokasi mencantumkan pilihan makan di tempat dan bawa pulang. Ketersediaan layanan dapat berubah.</p>\n</details>",
-      "css": ".ds-faq { border-bottom: 1px solid rgba(34, 26, 22, .17); } .ds-faq-summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 24px 0; font-family: Aptos, 'Segoe UI', Helvetica, sans-serif; font-size: 17px; font-weight: 900; cursor: pointer; list-style: none; color: #221a16; } .ds-faq-summary::-webkit-details-marker { display: none; } .ds-faq-summary::after { content: '+'; width: 31px; height: 31px; display: grid; place-items: center; flex: 0 0 auto; border: 1px solid rgba(34, 26, 22, .17); border-radius: 50%; background: #fffdf8; transition: transform .2s ease; } details[open] .ds-faq-summary::after { transform: rotate(45deg); } .ds-faq-body { max-width: 680px; margin: 0; padding: 0 52px 24px 0; color: #6d625b; font-family: Aptos, 'Segoe UI', Helvetica, sans-serif; font-size: 15px; line-height: 1.6; }"
+      "description": "Akordion FAQ dengan ikon + bergaya stiker — border sharp, background Paper Light.",
+      "html": "<details class=\"ds-faq\">\n  <summary class=\"ds-faq-q\">Bisa makan di tempat atau dibungkus?</summary>\n  <p class=\"ds-faq-a\">Informasi publik mencantumkan makan di tempat dan bawa pulang. Konfirmasi di lokasi.</p>\n</details>",
+      "css": ".ds-faq { border-bottom: 2px solid #221a16; } .ds-faq-q { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 17px; font-weight: 800; cursor: pointer; list-style: none; color: #221a16; } .ds-faq-q::-webkit-details-marker { display: none; } .ds-faq-q::after { content: '+'; width: 36px; height: 36px; display: grid; place-items: center; flex: 0 0 auto; border: 2px solid #221a16; border-radius: 4px; background: #faf6f0; font-family: Bangers, Impact, sans-serif; font-size: 24px; transition: transform .2s; } details[open] .ds-faq-q::after { transform: rotate(45deg); } .ds-faq-a { max-width: 640px; margin: 0; padding: 0 44px 22px 0; color: #7a6b62; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 15px; line-height: 1.6; }"
     }
   ],
   "narrative": {
     "northStar": "The Quiet Legend",
-    "overview": "Bakso Jamil tidak perlu berteriak. Seperti tahunya — sederhana dari luar, luar biasa dari dalam — desain ini bekerja dengan kehangatan yang tenang dan keyakinan yang tidak perlu dibuktikan. Tidak ada kilau berlebihan, tidak ada hirarki yang memaksa. Setiap elemen terasa seperti bagian dari warung yang sudah ada sejak lama: akrab, solid, dan tanpa pretensi. Layout bernapas lebar dengan tipografi display yang berani dan tak malu-malu — kontras sengaja antara headline kekar bergaya Impact dengan body yang hangat dan mudah dibaca. Palet bersumber dari semangkuk tahu-bakso: merah chili, hijau daun pisang, kaldu kecokelatan, dan kertas minyak yang temaram.",
+    "overview": "This is the visual world of a warung that never needed to advertise. The sign outside says 'TAHU' in imperfect red letters. Someone slapped a sticker with the price on the glass. The plywood board has been repainted so many times the edges have their own history. Everything feels applied by hand, not designed in software — because the people of Mojoagung recognize authenticity instantly, and they're the only audience that matters. The system is built on three material truths: plywood (warm layered neutrals), sticker red (bold unapologetic accent), and hand-lettering (Bangers as the painted sign, system sans as the everyday voice).",
     "keyCharacteristics": [
-      "Hangat tanpa menjadi manis. Warna-warna bersuhu tinggi tapi tidak terang.",
-      "Tipografi display kekar dan padat; body text ringan dan mengalir.",
-      "Komponen solid dan hangat — terasa seperti peralatan warung yang kokoh.",
-      "Bayangan lembut, tidak keras. Kedalaman datang dari layering.",
-      "Mobile-first, dengan ruang bernapas yang lapang di desktop."
+      "Setiap elemen bisa jadi benda sungguhan: stiker, papan nama, foto yang ditempel di papan.",
+      "Rotasi disengaja kecil — seperti barang yang ditempel tangan.",
+      "Border kasar dan tidak rata — meniru cat pinggir papan, bukan CSS sempurna.",
+      "Flat warm — tanpa gradien, tanpa efek kaca.",
+      "Ketidaksempurnaan adalah fitur: radius irregular, rotasi ringan, shadow stiker."
     ],
     "rules": [
-      { "name": "The One Scoop Rule", "body": "Chili Pepper digunakan di maksimal 10% dari luas layar mana pun. Kelangkaannya adalah intinya — seperti sambal di meja: sedikit, tapi kehadirannya terasa.", "section": "colors" },
-      { "name": "The One-Face Rule", "body": "Impact hanya untuk display, headline, dan title — tiga peran, satu jenis huruf. Tidak pernah untuk body, label, atau blockquote. Konsistensi adalah kepercayaan.", "section": "typography" },
-      { "name": "The Float Rule", "body": "Sebuah elemen terangkat atau tidak. Tidak ada hover-elevasi bertahap. Kartu tidak naik saat dihover; tombol bergeser 2px sebagai sinyal taktil.", "section": "elevation" }
+      { "name": "The Sticker Rule", "body": "Background + thick white border + thin ink border + slight rotation + offset shadow. A component that follows this recipe reads as a real sticker.", "section": "colors" },
+      { "name": "The One-Face Rule", "body": "Bangers owns display, headline, and title — never body, never blockquote text, never labels.", "section": "typography" },
+      { "name": "The Flat-By-Default Rule", "body": "An element rests flat or sticks out slightly. No hover elevation, no floating cards. Buttons shift on press (translate into their shadow) — the interaction is physical, not visual depth.", "section": "elevation" },
+      { "name": "The Irregular Corner Rule", "body": "No two opposite corners match. A border-radius of '18px 22px 16px 24px' reads as hand-painted; an identical radius on all four corners reads as software.", "section": "shapes" }
     ],
     "dos": [
-      "Do gunakan Chili Pepper hemat. Satu elemen per viewport sudah cukup.",
-      "Do pertahankan jarak bernapas. Layout tidak boleh terasa penuh.",
-      "Do gunakan tone warm di semua permukaan — bahkan putih pun harus hangat.",
-      "Do biarkan foto berbicara. Overlay minimal, koreksi warna minimal."
+      "Do gunakan slight rotation pada applied elements (stickers, badges, stamps). Mereka ditempel tangan.",
+      "Do jaga radii irregular. Dua sudut berlawanan yang sama adalah bug.",
+      "Do jaga setiap surface hangat — putih harus sehangat kertas, bukan dingin.",
+      "Do buat Tahu sebagai visual hero.",
+      "Do gunakan pola sticker button untuk semua primary actions."
     ],
     "donts": [
-      "Don't gunakan Impact untuk body text atau paragraf.",
-      "Don't tambahkan hard box-shadow (seperti 4px 4px 0 ink). Gunakan soft shadow saja.",
-      "Don't tambahkan klaim menu, harga, atau jam buka yang tidak ada di PRODUCT.md.",
-      "Don't gunakan warna dingin (biru, abu-abu dingin) — palet harus tetap hangat.",
-      "Don't buat elemen UI bersaing dengan foto. Foto adalah bukti, bukan hiasan."
+      "Don't gunakan Impact atau serif. Bangers adalah satu-satunya display face.",
+      "Don't gunakan pill-shaped (border-radius: 999px) — stiker punya sharp corners.",
+      "Don't gunakan gradien di background atau UI. Flat color only.",
+      "Don't tambahkan hard box-shadows atau large soft shadows. Jaga shadow kecil seperti stiker.",
+      "Don't gunakan warna dingin (biru, cool grey). Dunia ini hangat.",
+      "Don't tambahkan blur, glass, atau backdrop-filter.",
+      "Don't auto-scroll content. Stiker wall statis — biarkan orang baca dengan pace mereka."
     ]
   }
 }

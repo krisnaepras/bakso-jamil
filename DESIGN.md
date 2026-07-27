@@ -1,234 +1,261 @@
 ---
 name: Bakso Jamil
-description: Tahu Legendaris — warung tahu-bakso di Gambiran, Jombang
+description: Tahu Legendaris — warung tahu-bakso di Mojoagung, Jombang
 colors:
-  primary: "#9f231b"
-  primary-dark: "#76150f"
+  primary: "#c73a2b"
+  primary-dark: "#9a2317"
   neutral-ink: "#221a16"
-  neutral-muted: "#6d625b"
-  neutral-paper: "#fffaf0"
-  neutral-paper-2: "#f4ead9"
-  neutral-surface: "#fffdf8"
-  accent-leaf: "#3d5d3a"
-  accent-broth: "#bd6f32"
-  border-line: "rgba(34, 26, 22, .17)"
+  neutral-muted: "#7a6b62"
+  neutral-paper: "#f5f0e8"
+  neutral-paper-2: "#faf6f0"
+  neutral-plywood: "#ede5d8"
+  accent-gold: "#d9972b"
+  accent-wood: "#7c4a2b"
+  accent-green: "#3d6838"
+  border-line: "rgba(34, 26, 22, .15)"
 typography:
   display:
-    fontFamily: "Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif"
-    fontSize: "clamp(64px, 8vw, 120px)"
-    fontWeight: 500
-    lineHeight: .98
-    letterSpacing: "-.025em"
-  headline:
-    fontFamily: "Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif"
-    fontSize: "clamp(48px, 6vw, 84px)"
-    fontWeight: 500
-    lineHeight: .98
+    fontFamily: "Bangers, Impact, sans-serif"
+    fontSize: "clamp(96px, 15vw, 200px)"
+    fontWeight: 400
+    lineHeight: .88
     letterSpacing: "-.02em"
-  title:
-    fontFamily: "Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif"
-    fontSize: "clamp(30px, 4vw, 52px)"
-    fontWeight: 500
+  headline:
+    fontFamily: "Bangers, Impact, sans-serif"
+    fontSize: "clamp(48px, 6vw, 84px)"
+    fontWeight: 400
     lineHeight: .98
-    letterSpacing: ".015em"
+    letterSpacing: "-.01em"
+  title:
+    fontFamily: "Bangers, Impact, sans-serif"
+    fontSize: "clamp(30px, 4vw, 50px)"
+    fontWeight: 400
+    lineHeight: .98
+    letterSpacing: ".01em"
   body:
-    fontFamily: "Aptos, 'Segoe UI', Helvetica, sans-serif"
+    fontFamily: "system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
     fontSize: "16px"
     fontWeight: 400
     lineHeight: 1.6
   label:
-    fontFamily: "Aptos, 'Segoe UI', Helvetica, sans-serif"
+    fontFamily: "system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
     fontSize: "11px"
-    fontWeight: 800
+    fontWeight: 700
     lineHeight: 1.1
-    letterSpacing: ".13em"
+    letterSpacing: ".1em"
 rounded:
-  sm: "8px"
-  md: "16px"
-  lg: "26px"
-  full: "999px"
+  sticker: "4px"
+  frame-sm: "12px"
+  frame-md: "16px"
+  frame-lg: "22px"
+  pill: "999px"
 spacing:
-  sm: "8px"
-  md: "16px"
+  xs: "8px"
+  sm: "12px"
+  md: "20px"
   lg: "24px"
   xl: "40px"
+  section: "clamp(70px, 9vw, 110px)"
 components:
-  button-primary:
+  button-sticker:
     backgroundColor: "{colors.primary}"
-    textColor: "#ffffff"
-    rounded: "{rounded.full}"
-    height: "50px"
-    padding: "0 20px"
-  button-primary-hover:
-    backgroundColor: "{colors.primary-dark}"
-  button-light:
-    backgroundColor: "{colors.neutral-surface}"
+    textColor: "{colors.neutral-paper}"
+    typography: "display"
+    rounded: "{rounded.sticker}"
+    padding: "13px 26px"
+  button-sticker-light:
+    backgroundColor: "{colors.neutral-paper-2}"
     textColor: "{colors.neutral-ink}"
-    rounded: "{rounded.full}"
-    height: "50px"
-    padding: "0 20px"
+    rounded: "{rounded.sticker}"
+    padding: "13px 26px"
   card-default:
-    backgroundColor: "{colors.neutral-surface}"
+    backgroundColor: "{colors.neutral-paper-2}"
     textColor: "{colors.neutral-ink}"
-    rounded: "{rounded.lg}"
-  card-accent:
-    backgroundColor: "{colors.accent-leaf}"
-    textColor: "#ffffff"
-    rounded: "{rounded.lg}"
-  card-broth:
-    backgroundColor: "{colors.accent-broth}"
+    rounded: "{rounded.frame-lg}"
+  card-dark:
+    backgroundColor: "{colors.neutral-plywood}"
     textColor: "{colors.neutral-ink}"
-    rounded: "{rounded.lg}"
+    rounded: "{rounded.frame-lg}"
 ---
 
 # Design System: Bakso Jamil
 
 ## Overview
 
-**Creative North Star: "The Quiet Legend"**
+**Creative North Star: "The Quiet Legend"** — realized through the language of hand-painted warung signage and sticker art.
 
-Bakso Jamil tidak perlu berteriak. Seperti tahunya — sederhana dari luar, luar biasa dari dalam — desain ini bekerja dengan kehangatan yang tenang dan keyakinan yang tidak perlu dibuktikan. Tidak ada kilau berlebihan, tidak ada hirarki yang memaksa. Setiap elemen terasa seperti bagian dari warung yang sudah ada sejak lama: akrab, solid, dan tanpa pretensi.
+This is the visual world of a warung that never needed to advertise. The sign outside says "TAHU" in imperfect red letters. Someone slapped a sticker with the price on the glass. The plywood board has been repainted so many times the edges have their own history. Everything feels applied by hand, not designed in software — because the people of Mojoagung recognize authenticity instantly, and they're the only audience that matters.
 
-Layout bernapas lebar dengan tipografi display yang berani dan tak malu-malu — kontras sengaja antara headline kekar bergaya Impact dengan body yang hangat dan mudah dibaca. Palet bersumber dari semangkuk tahu-bakso: merah chili, hijau daun pisang, kaldu kecokelatan, dan kertas minyak yang temaram.
+The system is built on three material truths: **plywood** (warm layered neutrals), **sticker red** (bold unapologetic accent), and **hand-lettering** (Bangers as the painted sign, system sans as the everyday voice).
 
 **Key Characteristics:**
-- Hangat tanpa menjadi manis. Warna-warna bersuhu tinggi tapi tidak terang.
-- Tipografi display kekar dan padat; body text ringan dan mengalir.
-- Komponen solid dan hangat — terasa seperti peralatan warung yang kokoh.
-- Bayangan lembut, tidak keras. Kedalaman datang dari layering, not hard shadow.
-- Mobile-first, dengan ruang bernapas yang lapang di desktop.
+- Every element could be a real object: a sticker, a painted sign, a photo taped to a board.
+- Rotations are intentional but slight — like things applied by hand.
+- Rough, irregular borders suggest painted edges, not CSS perfection.
+- Flat warmth — no gradients, no glass effects.
+- Imperfection is the feature: irregular radii, slight rotations, sticker shadows.
 
 ## Colors
 
-Palet terinspirasi dari semangkuk tahu-bakso: elemen-elemen yang sudah dikenal, tidak mengejutkan, tapi komposisinya terasa pas.
+Warm, grounded, like a warung at golden hour.
 
 ### Primary
-- **Chili Pepper** (#9f231b): Warna utama. Muncul di tombol, aksen navigasi, dan elemen interaktif. Cukup berani untuk memandu tanpa mendominasi.
-- **Chili Dark** (#76150f): Hover state dari Chili Pepper. Lebih dalam, lebih hangat.
+- **Sticker Red** (#c73a2b): The red of warung signage and price stickers. Used for the hero TAHU lettering, primary buttons, accent labels. Always applied as a solid block — never as a gradient or tint.
+- **Sticker Dark** (#9a2317): Deeper red for hover states on red elements.
 
 ### Neutral
-- **Cracked Pepper** (#221a16): Teks utama. Hitam yang tidak hitam — hangat seperti lada hitam tumbuk.
-- **Sea Salt** (#6d625b): Teks sekunder, caption, dan label. Abu-abu hangat yang tidak redup.
-- **Wax Paper** (#fffaf0): Latar belakang utama. Putih krem seperti kertas minyak.
-- **Wax Paper Fold** (#f4ead9): Latar belakang sekunder (footer, section divider). Satu langkah lebih gelap dari Wax Paper.
-- **Tofu Sheet** (#fffdf8): Permukaan kartu dan container. Hampir putih dengan kehangatan hampir tak terlihat.
-- **Garis** — `rgba(34, 26, 22, .17)`: Warna border default. Tidak hitam solid — seperti bayangan tipis di pinggir piring.
+- **Ink** (#221a16): Dark brown-black for all text and outlines. Warm enough to feel written, not printed.
+- **Sea Salt** (#7a6b62): Secondary text, subtle descriptions. Warm grey.
+- **Plywood** (#f5f0e8): The primary page background. Warm, paper-like, the base everything sits on.
+- **Paper Light** (#faf6f0): Card and surface background. Slightly lighter than Plywood.
+- **Plywood Dark** (#ede5d8): Used for quote cards, sticker wall background, and tonal variety.
 
 ### Accent
-- **Banana Leaf** (#3d5d3a): Hijau daun pisang. Aksen dekoratif — muncul di bullet indikator, bukan di UI utama.
-- **Beef Broth** (#bd6f32): Emas kaldu. Digunakan di background foto hero, sebagai pengingat visual akan kuah.
+- **Gold** (#d9972b): Warm golden accent — inner frame lines, star markers, subtle paint-layer reveals. Never used as a primary UI color.
+- **Wood** (#7c4a2b): Deep brown for warmth in selected contexts.
+- **Green** (#3d6838): Service indicators (halal, available). Functional, not decorative.
 
 ### Named Rules
-**The One Scoop Rule.** Chili Pepper digunakan di maksimal 10% dari luas layar mana pun. Kelangkaannya adalah intinya — seperti sambal di meja: sedikit, tapi kehadirannya terasa.
+**The Sticker Rule.** Background + thick white border + thin ink border + slight rotation + offset shadow. A component that follows this recipe reads as a real sticker.
 
 ## Typography
 
-**Display Font:** Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif
-**Body Font:** Aptos, "Segoe UI", Helvetica, sans-serif
+**Display Font:** Bangers, Impact, sans-serif
+**Body Font:** system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif
 
-**Character:** Kontras sengaja antara headline yang kekar dan padat (Impact) dengan body yang hangat dan mudah dibaca (Aptos). Impact memberi kehadiran fisik — cocok untuk judul pendek yang harus ditumbuk ke ingatan. Aptos menjaga paragraf tetap enak dibaca tanpa bersaing.
+**Character:** Bangers brings the energy of hand-painted warung lettering — bold, slightly irregular, unmistakably human. It's the font of "TAHU" painted on plywood, of stiker harga on the glass case, of the hand-lettered "BUKA" sign. Body text stays in system sans for readability and honesty — warungs don't use fancy body fonts.
 
 ### Hierarchy
-- **Display** (500, clamp(64px, 8vw, 120px), .98): Hanya untuk hero headline. Satu kalimat pendek yang langsung menyampaikan inti. Jangan pernah digunakan di body atau heading seksi.
-- **Headline** (500, clamp(48px, 6vw, 84px), .98): Heading seksi (section title). Pakai Impact juga, ukuran lebih kecil dari Display. Letter-spacing dikurangi (-.02em) untuk kesan lebih rapat.
-- **Title** (500, clamp(30px, 4vw, 52px), .98): Judul di dalam kartu atau komponen. Impact dengan letter-spacing sedikit positif (.015em).
-- **Body** (400, 16px, 1.6): Teks paragraf. Max line length 65–75 karakter. Aptos menjaga readability di layar apa pun.
-- **Label** (800, 11px, 1.1): Kicker, caption, tombol. Pakai body font dengan weight ekstrim (800–900), ALL CAPS, letter-spacing lebar (.13em–.15em). Muncul sebagai elemen kecil di atas headline atau di dalam kartu.
+- **Display** (400, clamp(96px, 15vw, 200px), .88): Only for the hero "TAHU". Massive, owns the viewport. Rotated -2deg by default.
+- **Headline** (400, clamp(48px, 6vw, 84px), .98): Section headings. Bangers, large, slight letter-spacing compression. Slight -0.5deg rotation.
+- **Title** (400, clamp(30px, 4vw, 50px), .98): Card titles and component headings. Bangers, within content.
+- **Body** (400, 16px, 1.6): Paragraphs. System sans, warm and readable. Max width 65–75ch.
+- **Label** (700, 11px, 1.1): Small captions, metadata. System sans, uppercase, tracked .1em.
 
-**Blockquote:** Georgia, Cambria, serif — weight 700, size clamp(27px, 3vw, 42px). Saturasi visual setelah dominasi Impact; serif memberi jeda dan kehangatan berbeda.
+### Blockquote (Bangers style)
+Quote marks use Bangers at 66px. Blockquote text uses system sans at 800 weight, clamp(26px, 3.2vw, 40px). The serif warmth of the old system is replaced by the bold directness of hand-painted simplicity.
 
 ### Named Rules
-**The One-Face Rule.** Impact hanya untuk display, headline, dan title — tiga peran, satu jenis huruf. Tidak pernah untuk body, label, atau blockquote. Konsistensi adalah kepercayaan.
+**The One-Face Rule.** Bangers owns display, headline, and title — never body, never blockquote text, never labels.
 
 ## Layout
 
-Layout bernapas lebar. Kontainer utama (`--max: 1180px`) dengan padding simetris. Dua kolom di hero, detail section, visit section; grid asimetris 7/5 dan 5/7 di details.
+Vertical scroll, single page. Max container width 1120px. Sections stack with clamp(70px, 9vw, 110px) vertical padding.
 
-**Spacing rhythm:**
-- Section padding: clamp(78px, 10vw, 130px) vertikal
-- Gap antar elemen dalam grid: 20–24px
-- Padding dalam kartu: clamp(28px, 4vw, 52px)
-- Responsive breakpoint utama: 980px (grid → single column), 760px (mobile nav muncul), 430px (extra small)
+Two-column grids at desktop collapse to single at 960px. The hero is a balanced two-column split: left the TAHU lettering + action, right the framed photo.
 
-**Responsive behavior:**
-- Semua grid collapse ke single column di bawah 980px
-- Di bawah 760px: navigasi berubah jadi drawer, hero visual mengecil, foto-caption menghilang di 430px
-- Mobile map muncul sebagai fixed CTA bottom di bawah 760px
+The sticker wall breaks the layout rhythm — full-width, darker background, dense with items. It's the visual counterpart to the old marquee: a wall of stickers instead of auto-scrolling text.
 
 ## Elevation & Depth
 
-Sistem ini menggunakan **tonal layering dan soft shadow** untuk menciptakan kedalaman. Tidak ada hard box-shadow. Lapisan dibuat melalui perbedaan warna latar (Wax Paper → Wax Paper Fold → Tofu Sheet) dan elemen yang mengapung dengan bayangan lembut.
+Depth comes from layering, not shadows. The system uses two shadow tokens sparingly:
 
-Komponen seperti kartu, foto, dan container mendapat soft shadow (`0 22px 70px rgba(73, 36, 20, .13)`). Cukup untuk memberi kesan terangkat tanpa membuat bayangan mendominasi.
+- **Soft shadow** (`6px 6px 0 rgba(0,0,0,.08)`): Applied to rough frames, cards, and containers. Subtle, warm offset.
+- **Sticker shadow** (`3px 4px 0 rgba(0,0,0,.12)`): Applied to sticker buttons and badge elements. Simulates the thickness of a physical sticker.
 
-Kedalaman juga muncul dari overlay gelap pada foto (gradient `transparent 38% → rgba(28, 11, 6, .74)`) — memberi teks di atas gambar kontras yang cukup tanpa merusak foto.
+No gradient overlays on surfaces. No glass or blur. Depth is flat and honest — like a sticker on a window.
 
 ### Named Rules
-**The Float Rule.** Sebuah elemen terangkat atau tidak. Tidak ada hover-elevasi bertahap. Kartu tidak naik saat dihover; tombol bergeser 2px sebagai sinyal taktil.
+**The Flat-By-Default Rule.** An element rests flat or sticks out slightly. No hover elevation, no floating cards. Buttons shift on press (translate into their shadow) — the interaction is physical, not visual depth.
 
 ## Shapes
 
-**Corner language:** 26px (variabel `--radius`) adalah radius default untuk kartu, container, dan section wrap. Ini adalah radius yang cukup besar untuk terasa disengaja tapi tidak menggelembung seperti balon.
+The system refuses uniform radii. Every corner is slightly different to suggest hand-made irregularity.
 
-- Tombol: pill shape (999px), tegas dan fungsional.
-- Foto hero: organic bespoke shape (`border-radius: 44% 18px 46% 22px / 25% 18px 30% 20px`) — satu-satunya bentuk organik di sistem. Mengingatkan pada pinggiran mangkuk atau piring.
-- Stamp: lingkaran sempurna dengan rotasi -8deg.
-- Kartu kecil dan chip: 16px.
-- Navigasi dan elemen kecil lainnya: 8px.
-- Detail card text panel: border 2px + shadow untuk memberi bobot berbeda dari card foto.
+- **Sticker/sharp** (4px): Buttons, small badges, sticky notes, label markers. The default for interactive elements.
+- **Frame small** (12px): Photo inner corners, small containers.
+- **Frame medium** (16px): Cards, quote cards, general containers.
+- **Frame large** (18px–24px): Rough frames, hero photo borders, section wraps. Applied as irregular pairs (e.g., `18px 22px 16px 24px`) for a hand-drawn feel.
+- **Pill** (999px): Never used — no pill-shaped elements in the Papan Nama & Stiker world.
 
-Borders: 1px `border-line` di kartu biasa; 2px `neutral-ink` di elemen yang butuh kehadiran lebih kuat (kartu aksen, tombol, CTA).
+Borders: 2–3px solid Ink. The default is 3px for the "painted" feel. Primary elements (stickers) add a 3px white inner border (simulating sticker paper) before the ink border.
+
+### Named Rules
+**The Irregular Corner Rule.** No two opposite corners match. A border-radius of `18px 22px 16px 24px` reads as hand-painted; an identical radius on all four corners reads as software.
 
 ## Components
 
-### Buttons
+### Sticker Button
 
-Tombol terasa solid dan hangat — seperti alat dapur yang enak dipegang.
+The signature interactive element. It looks like a physical sticker slapped onto the surface.
 
-- **Shape:** Pill (border-radius: 999px). Tinggi 50px konsisten.
-- **Stroke:** 2px solid `neutral-ink`.
-- **Primary:** Background `Chili Pepper`, teks putih. Padding horizontal 20px.
-- **Hover:** Background `Chili Dark`, bergeser 2px ke kanan-bawah, shadow berkurang 2px.
-- **Active:** Bergeser 4px, shadow hilang total.
-- **Light variant:** Background `Tofu Sheet`, teks `Cracked Pepper`. Hover ke cream lebih hangat (#fff4df).
-- **Font:** Label style (800, 13px, ALL CAPS, letter-spacing reguler). Ikon SVG inline 18px.
+- **Shape:** Sharp corner (4px border-radius).
+- **Appearance:** 3px white border (sticker paper), 2px ink border (the printed edge), red or light background.
+- **Typography:** Bangers, 22px, letter-spacing .04em.
+- **Rotation:** -1.2deg by default. Creates the "slapped on" feel.
+- **Shadow:** 4px offset, subtle dark. Simulates sticker thickness.
+- **Hover:** Rotation reduces to -.6deg, button shifts -2px up-left.
+- **Active:** Translates into its shadow (physical press).
+- **Light variant:** Paper Light background, Ink text, +.8deg rotation. Hovers to Plywood Dark.
 
-### Cards & Containers
+### Rough Frame
 
-- **Default card:** Corner 26px, background `Tofu Sheet`, soft shadow. Border 1px `border-line`.
-- **Accent cards:** Border 2px `Cracked Pepper`. Background `Banana Leaf` (teks putih) atau `Beef Broth` (teks `Cracked Pepper`). Tone berbeda secara sengaja.
-- **Hero photo:** Organic bespoke shape, background `Beef Broth`, soft shadow kuat. Foto dalamnya punya overlay gradient + hover scale.
-- **Detail cards:** Corner 26px, background `Tofu Sheet`, overflow hidden. Foto dalamnya punya hover scale + overlay gradient gelap di 38% bawah.
+A container for photos. Simulates a painted wooden frame.
 
-### Inputs & Fields
+- **Shape:** Irregular corners (e.g., `18px 22px 16px 24px`).
+- **Border:** 3px solid Ink.
+- **Padding:** 10px inner padding showing Paper Light (like mat board).
+- **Inner detail:** A 2px Gold border at 6px inset, 50% opacity — suggests old paint showing through.
+- **Shadow:** Soft shadow.
 
-(Tidak ada form input di halaman saat ini. Tombol dan navigasi adalah satu-satunya elemen interaktif.)
+### Sticker Item
 
-### Navigation
+A decorative label in the sticker wall, representing menu items.
 
-- **Style:** Sticky header dengan backdrop blur (18px) di atas background semi-transparan Wax Paper. Border bottom 1px `border-line`.
-- **Desktop:** Link horizontal dengan hover underline grow effect (kanan→kiri). Tombol CTA Maps di ujung.
-- **Mobile (< 760px):** Fixed dropdown dari header. Backdrop blur + shadow. Transisi opacity + scale.
+- **Shape:** 3px border-radius (sharp sticker).
+- **Border:** 3px solid Ink.
+- **Background:** Alternates red (odd) and Paper Light (even).
+- **Typography:** Bangers, 20px. Red items get Paper Light text.
+- **Rotation:** Alternates -1.5deg and +1.8deg.
+- **Shadow:** Sticker shadow.
 
-### Marquee
+### Quote Card (Plywood)
 
-Kontainer hitam penuh lebar dengan teks putih. Auto-scrolling horizontal infinite (28s). Teks terpisah oleh diamond `✦` emas. Bersifat purely dekoratif (`aria-hidden`).
+A container for testimonial content.
 
-### Stamp
+- **Shape:** Irregular corners (e.g., `20px 16px 22px 18px`).
+- **Border:** 3px solid Ink.
+- **Background:** Plywood Dark.
+- **Shadow:** Soft shadow.
+- **Quote mark:** Bangers, 66px, Sticker Red, 50% opacity.
 
-Lingkaran merah dengan rotasi -8deg. Digunakan sebagai badge dekoratif di atas foto hero. Border 2px + shadow. Teks uppercase pendek (3 kata).
+### Detail Card with Overlay
+
+Photo card with text overlay.
+
+- **Shape:** Irregular corners (e.g., `18px 22px 16px 24px`).
+- **Border:** 3px solid Ink.
+- **Shadow:** Soft shadow.
+- **Overlay:** Gradient from transparent 38% to dark (rgba(28, 11, 6, .7)) at bottom.
+- **Label badge:** Sticker-like mini badge — Sticker Red background, 2px Ink border, rotated -1deg, Bangers font.
+- **Hover:** Photo scales 1.04x.
+
+### Navigation Link
+
+- **Style:** Simple text link with growing underline (left to right).
+- **Weight:** 700. Size: 14px.
+- **Underline:** 3px Sticker Red, rounded.
+
+### FAQ Accordion
+
+- **Toggle:** `+` icon inside a sticker-style button (4px border-radius, 2px Ink border, Paper Light background).
+- **Open state:** `+` rotates 45deg.
+- **Body:** Sea Salt color, 15px.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** gunakan Chili Pepper hemat. Satu elemen per viewport sudah cukup.
-- **Do** pertahankan jarak bernapas. Layout tidak boleh terasa penuh.
-- **Do** gunakan tone warm di semua permukaan — bahkan putih pun harus hangat.
-- **Do** biarkan foto berbicara. Overlay minimal, koreksi warna minimal.
+- **Do** use slight rotation on applied elements (stickers, badges, stamps). They were applied by hand.
+- **Do** keep radii irregular. Two matching opposite corners is a bug.
+- **Do** keep every surface warm — even whites must be paper-warm, not cool.
+- **Do** make Tahu the visual hero. Section headings and hero lettering must center tahu.
+- **Do** use the sticker button pattern for all primary actions.
 
 ### Don't:
-- **Don't** gunakan Impact untuk body text atau paragraf.
-- **Don't** tambahkan hard box-shadow (seperti `4px 4px 0 ink`). Gunakan soft shadow saja.
-- **Don't** tambahkan klaim menu, harga, atau jam buka yang tidak ada di PRODUCT.md.
-- **Don't** gunakan warna dingin (biru, abu-abu dingin) — palet harus tetap hangat.
-- **Don't** buat elemen UI bersaing dengan foto. Foto adalah bukti, bukan hiasan.
+- **Don't** use Impact or serif fonts. Bangers is the only display face.
+- **Don't** use pill-shaped (border-radius: 999px) anything — stickers have sharp corners.
+- **Don't** use gradients on backgrounds or UI elements. Flat color only.
+- **Don't** add hard box-shadows or large soft shadows. Keep shadows small and sticker-like.
+- **Don't** use cold colors (blue, cool grey). The world is warm.
+- **Don't** add blur, glass, or backdrop-filter effects. The world is honest and flat.
+- **Don't** auto-scroll content. The sticker wall is static — let people read at their pace.

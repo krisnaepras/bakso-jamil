@@ -1,30 +1,42 @@
-# Website Bakso Jamil — Gambiran, Jombang
+# sv
 
-Landing page company profile statis untuk Bakso Jamil yang sesuai dengan tautan Google Maps:
-`https://maps.app.goo.gl/VFTVoR3SuKB9v6Au8`
+Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
 
-## Menjalankan
+## Creating a project
 
-Buka `index.html` langsung di browser, atau jalankan server lokal:
+If you're seeing this, you've probably already done this step. Congrats!
 
-```bash
-python -m http.server 8080
+```sh
+# create a new project
+npx sv create my-app
 ```
 
-Lalu buka `http://localhost:8080`.
+To recreate this project with the same configuration:
 
-## Isi proyek
+```sh
+# recreate this project
+npx sv@0.16.6 create --template minimal --types ts --no-install .
+```
 
-- `index.html` — HTML, CSS, JavaScript, metadata SEO, dan schema Restaurant.
-- `assets/bakso-jamil-google-maps.webp` — foto utama dari galeri publik Google Maps.
-- `assets/bakso-jamil-detail-bakso.webp` — potongan editorial dari foto utama.
-- `assets/bakso-jamil-detail-tahu.webp` — potongan editorial dari foto utama.
-- `assets/bakso-jamil-og.webp` — social preview dari foto utama.
-- `SKILLS_USED.md` — skill skills.sh yang dijadikan pedoman.
-- `CREDITS.md` — catatan sumber aset dan batasan informasi.
+## Developing
 
-## Catatan SEO
+Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
 
-Website telah memiliki title dan meta description lokal, hierarchy heading, alt text deskriptif, Open Graph, Twitter Card, JSON-LD Restaurant, lazy loading, semantic HTML, CTA Google Maps, serta copy yang menghindari klaim harga atau jam operasional yang belum terverifikasi.
+```sh
+npm run dev
 
-Sebelum dipublikasikan ke domain produksi, tambahkan canonical URL dan URL absolut untuk `og:image` setelah domain final tersedia.
+# or start the server and open the app in a new browser tab
+npm run dev -- --open
+```
+
+## Building
+
+To create a production version of your app:
+
+```sh
+npm run build
+```
+
+You can preview the production build with `npm run preview`.
+
+> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
